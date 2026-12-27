@@ -118,10 +118,10 @@ SOFTWARE.
 [addon-doc-example]: https://github.com/ioncb-hassio-addons/app-example/blob/a499f71/README.md
 [example-issue]: https://github.com/ioncb-hassio-addons/app-example/issues
 [example-version-shield]: https://img.shields.io/badge/version-a499f71-blue.svg
-[addon-retro-web]: https://github.com/ioncb-hassio-addons/app-retro-web/tree/835fd51
-[addon-doc-retro-web]: https://github.com/ioncb-hassio-addons/app-retro-web/blob/835fd51/README.md
+[addon-retro-web]: https://github.com/ioncb-hassio-addons/app-retro-web/tree/5b6e18c
+[addon-doc-retro-web]: https://github.com/ioncb-hassio-addons/app-retro-web/blob/5b6e18c/README.md
 [retro-web-issue]: https://github.com/ioncb-hassio-addons/app-retro-web/issues
-[retro-web-version-shield]: https://img.shields.io/badge/version-835fd51-blue.svg
+[retro-web-version-shield]: https://img.shields.io/badge/version-5b6e18c-blue.svg
 [jhoncb]: https://github.com/jhoncb
 [issue]: https://github.com/ioncb-hassio-addons/repository-edge/issues
 [license-shield]: https://img.shields.io/github/license/ioncb-hassio-addons/repository-edge.svg

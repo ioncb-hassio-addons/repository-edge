@@ -1,4 +1,7 @@
 # Changelog since v0.1.1
+- ⬆️ Update express-rate-limit to v8.7.6 (#26)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update helmet to v9 (#25)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
