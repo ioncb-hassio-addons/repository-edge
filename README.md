@@ -114,10 +114,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[addon-example]: https://github.com/ioncb-hassio-addons/app-example/tree/a499f71
-[addon-doc-example]: https://github.com/ioncb-hassio-addons/app-example/blob/a499f71/README.md
+[addon-example]: https://github.com/ioncb-hassio-addons/app-example/tree/9139041
+[addon-doc-example]: https://github.com/ioncb-hassio-addons/app-example/blob/9139041/README.md
 [example-issue]: https://github.com/ioncb-hassio-addons/app-example/issues
-[example-version-shield]: https://img.shields.io/badge/version-a499f71-blue.svg
+[example-version-shield]: https://img.shields.io/badge/version-9139041-blue.svg
 [addon-retro-web]: https://github.com/ioncb-hassio-addons/app-retro-web/tree/5b6e18c
 [addon-doc-retro-web]: https://github.com/ioncb-hassio-addons/app-retro-web/blob/5b6e18c/README.md
 [retro-web-issue]: https://github.com/ioncb-hassio-addons/app-retro-web/issues
